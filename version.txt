@@ -1,0 +1,3 @@
+version=1.0.0
+url=https://github.com/artembarash-tech/TecoMantis/releases/download/v1.0.0/TecoMantis.exe
+sha256=3B6DBAB7CFB0C4CEA1DF897FFCE2DE561859BF057170BD2B72B58868B70FEB47
